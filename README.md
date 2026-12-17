@@ -1,5 +1,6 @@
 # Olist E-commerce Sales Analysis (SQL, BigQuery)
 I used SQL in BigQuery to explore order data from Olist, a Brazilian marketplace (2016-2018, from Kaggle). I wanted to practice joining tables and answer a few questions a business might ask.
+Dashboard built from the same data: [olist_sales_dashboard](https://github.com/zahraap24/olist_sales_dashboard)
 
 ## Process
 1. Uploaded 7 CSV files to BigQuery
